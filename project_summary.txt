@@ -1,0 +1,21 @@
+
+URBAN AIR QUALITY & PM2.5 PREDICTION
+====================================
+
+Dataset: Beijing PM2.5 Dataset
+
+Original Records: 43824
+Cleaned Records: 41757
+
+Training Records: 33405
+Testing Records: 8352
+
+Best Model: Random Forest
+
+MAE: 46.0659
+RMSE: 67.1443
+R2 Score: 0.4928
+
+Sample PM2.5 Prediction: 55.16 µg/m3
+
+Project Status: Completed
