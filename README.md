@@ -47,20 +47,34 @@ Random Forest
 
 Predicted PM2.5: 55.16 µg/m³
 
-## Visualizations
+## Project Visualizations
 
-The project generates the following visualizations:
+### 1. PM2.5 Distribution
+![PM2.5 Distribution](visualizations/pm25_distribution.png)
 
-- PM2.5 distribution
-- PM2.5 time-series analysis
-- Monthly pollution analysis
-- Hourly pollution analysis
-- Correlation heatmap
-- PM2.5 versus temperature
-- Wind direction analysis
-- Model comparison
-- Actual versus predicted PM2.5
+### 2. PM2.5 Time Series
+![PM2.5 Time Series](visualizations/pm25_time_series.png)
 
+### 3. Monthly Pollution Analysis
+![Monthly Pollution](visualizations/monthly_pollution.png)
+
+### 4. Hourly Pollution Analysis
+![Hourly Pollution](visualizations/hourly_pollution.png)
+
+### 5. Correlation Heatmap
+![Correlation Heatmap](visualizations/correlation_heatmap.png)
+
+### 6. PM2.5 vs Temperature
+![PM2.5 vs Temperature](visualizations/pm25_vs_temperature.png)
+
+### 7. Wind Direction Analysis
+![Wind Direction](visualizations/wind_direction.png)
+
+### 8. Model Comparison
+![Model Comparison](visualizations/model_comparison.png)
+
+### 9. Actual vs Predicted PM2.5
+![Actual vs Predicted](visualizations/actual_vs_predicted.png)
 ## Project Structure
 
 - data/
